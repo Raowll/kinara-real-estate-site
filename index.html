@@ -124,7 +124,16 @@ nav .lk:hover,nav .lk.on,.txt:hover{text-decoration:underline;text-underline-off
 .intro{pointer-events:none;position:absolute;left:var(--gut);bottom:calc(var(--gut) + var(--ub));max-width:680px;transition:opacity .4s,transform .4s}
 .intro h1{font-size:var(--s5);line-height:1.02}
 .intro p{max-width:27em;margin-top:18px}
-.intro .hint{display:block;margin-top:34px;font-size:var(--s1);color:var(--ink)}
+.intro .hint{display:flex;align-items:center;gap:14px;margin-top:30px;font-size:var(--s2);font-weight:700;color:var(--ink)}
+/* scroll cue: two arrows that light up one after the other, downwards */
+.cue{flex:none;display:inline-grid;width:22px;color:#ffe0b5}
+.cue i{height:.5em;font-size:22px;display:grid;place-items:center;animation:cue 1.8s ease-in-out infinite}
+.cue i+i{animation-delay:.22s}
+.cue i::after{content:"";width:.5em;height:.5em;border:solid currentColor;border-width:0 2.5px 2.5px 0;border-radius:1px;transform:translateY(-20%) rotate(45deg)}
+@keyframes cue{0%,70%,100%{opacity:.65;transform:translateY(-2px)}35%{opacity:1;transform:translateY(3px)}}
+.keep{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:var(--s1);color:var(--ink)}
+.keep .cue{width:16px}.keep .cue i{font-size:16px}
+#more{display:inline-flex;align-items:center;gap:8px}#more .cue{width:12px}#more .cue i{font-size:11px}#more .cue i::after{border-width:0 1.8px 1.8px 0}
 .picker{position:absolute;left:var(--gut);top:50%;transform:translateY(-50%);width:min(308px,calc(100% - 32px));padding:20px;background:#0d171bf0;transition:opacity .35s}
 .picker small{display:block;font-size:var(--s1);color:var(--dim)}
 .picker h2{display:inline-block;font-size:30px;margin:2px 10px 0 0}
@@ -141,7 +150,7 @@ nav .lk:hover,nav .lk.on,.txt:hover{text-decoration:underline;text-underline-off
 .step:hover:not(:disabled){background:#ffffff33}
 .cta:disabled{background:#ffffff1f;color:var(--dim);cursor:default}
 .step:disabled{opacity:.35;cursor:default}
-.picker .tip{font-size:var(--s0);color:var(--dim);margin:14px 0 0}
+.picker .tip{font-size:var(--s0);color:var(--dim);margin:8px 0 0}
 .picker,.room,.rail,.sheet{border-radius:var(--r)}
 .where span,.tag,.load,.ok{border-radius:var(--r1)}
 .tag{position:absolute;left:0;top:0;pointer-events:none;display:flex;gap:10px;align-items:baseline;font-size:var(--s2);line-height:1;padding:9px 12px;background:#ffe0b5;color:#10191c;white-space:nowrap;opacity:0;transition:opacity .2s}
@@ -158,7 +167,7 @@ nav .lk:hover,nav .lk.on,.txt:hover{text-decoration:underline;text-underline-off
 
 /* walk */
 .where{position:absolute;top:68px;left:var(--gut);display:flex;gap:6px}
-.where span{white-space:nowrap;font-size:var(--s1);padding:6px 11px;background:#0d171bd9}
+.where>span{white-space:nowrap;font-size:var(--s1);padding:6px 11px;background:#0d171bd9}
 .room{position:absolute;left:var(--gut);bottom:calc(var(--gut) + var(--ub));width:min(300px,calc(100% - 2*var(--gut)));padding:16px 18px 18px;background:#0d171be0;opacity:0;transform:translateY(10px);transition:opacity .45s,transform .45s;pointer-events:none}
 .room.on{opacity:1;transform:none}
 .room h3{margin-bottom:5px}
@@ -175,7 +184,7 @@ nav .lk:hover,nav .lk.on,.txt:hover{text-decoration:underline;text-underline-off
 .ph #fw{display:block;position:absolute;height:var(--fh);width:0;visibility:hidden}
 .ph #cv{background:#0d171b}
 .ph .where{top:calc(var(--fh) + 18px);right:var(--gut);justify-content:space-between}
-.ph .where span{padding:0;background:none;color:var(--dim);line-height:20px}
+.ph .where>span{padding:0;background:none;color:var(--dim);line-height:20px}
 .ph .room{top:calc(var(--fh) + 42px);bottom:auto;width:auto;right:var(--gut);padding:0;background:none}
 .ph .room h3{font-size:30px;line-height:1.15;margin-bottom:6px}
 .ph .room p{font-size:var(--s2);line-height:1.5}
@@ -383,7 +392,7 @@ footer .legal{grid-column:1/-1;margin-top:44px;font-size:var(--s0);max-width:78e
 }
 @media(max-width:400px){nav .logo span{display:none}.picker .row .cta{padding:0 8px}}
 @media(max-width:340px){.club .amg{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}.js .rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.cue i{animation:none}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -416,7 +425,7 @@ footer .legal{grid-column:1/-1;margin-top:44px;font-size:var(--s0);max-width:78e
   <div class="intro" id="intro">
    <h1>Kinara Residences</h1>
    <p>Forty levels on the Worli sea face, one residence on each floor, every room turned to the Arabian Sea.</p>
-   <span class="hint" id="hint">Scroll to choose your floor</span>
+   <span class="hint"><span class="cue" aria-hidden="true"><i></i><i></i></span><span id="hint">Scroll to go inside</span></span>
   </div>
   <div class="picker off" id="picker" aria-live="polite">
    <small id="pk-type">Sea Residence</small>
@@ -433,6 +442,7 @@ footer .legal{grid-column:1/-1;margin-top:44px;font-size:var(--s0);max-width:78e
     <button class="step" id="dn" aria-label="Lower floor"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></button>
     <button class="cta" id="go">Walk through this home</button>
    </div>
+   <p class="keep"><span class="cue" aria-hidden="true"><i></i><i></i></span>Or keep scrolling to walk in</p>
    <p class="tip" id="tip">Tap a floor on the tower, or use the arrows.</p>
   </div>
   <div class="tag" id="tag"></div>
@@ -440,7 +450,7 @@ footer .legal{grid-column:1/-1;margin-top:44px;font-size:var(--s0);max-width:78e
   <div id="slot"><canvas id="cv"></canvas></div><i id="fw"></i>
   <canvas id="fx" aria-hidden="true"></canvas>
   <div class="walkui off" id="ui">
-   <div class="where"><span id="where">Level 28 · Sea Residence</span><span id="more">Scroll to walk</span></div>
+   <div class="where"><span id="where">Level 28 · Sea Residence</span><span id="more"><span class="cue" aria-hidden="true"><i></i><i></i></span>Keep scrolling to walk</span></div>
    <div id="rooms"></div>
    <ul class="rail" id="rail"></ul>
    <div class="load" id="load" hidden>Loading walkthrough</div>
@@ -605,7 +615,7 @@ const next=d=>{let i=LV.indexOf(sel)+d;while(LV[i]&&LV[i].sold)i+=d;if(LV[i])pic
 $('up').onclick=()=>next(-1);$('dn').onclick=()=>next(1);
 const lv=e=>{const b=e.target.closest('.b');return b&&LV.find(v=>v.l===+b.dataset.l)};
 const mouse=matchMedia('(hover:hover) and (pointer:fine)').matches;
-if(mouse)$('hint').textContent='Move over the tower, or scroll, to choose your floor';
+if(mouse)$('hint').textContent='Scroll to go inside, or pick a floor on the tower';
 if(mouse)$('tip').textContent='Move over the tower to see each floor. Click one to go inside.';
 // the mouse previews floors, a click goes in; on touch a tap chooses and the button goes in
 let hero=false,heroT,hot=0;     // hero: the card opened from the first screen by hovering the tower
