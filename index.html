@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinara Residences, Worli sea face, Mumbai</title>
+<meta name="description" content="Kinara Residences on the Worli sea face, Mumbai. Choose a floor on the tower and walk through a sea-facing home, room by room.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d171b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kinara Residences, Worli sea face">
+<meta property="og:description" content="Kinara Residences on the Worli sea face, Mumbai. Choose a floor on the tower and walk through a sea-facing home, room by room.">
+<meta property="og:image" content="/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="img/tower.webp" as="image" fetchpriority="high">
+<link rel="preload" href="fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/lato-400-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/lato-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/lato-700-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/lato-700.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Marcellus';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/marcellus-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Marcellus';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/marcellus.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root{
+ /* Marcellus for headings and key numbers, Lato for the rest. Six sizes: 12 notes, 13 small, 15 text, 20 titles, 28-42 section headings, 38-66 name */
+ --s0:12px;--s1:13px;--s2:15px;--s3:20px;--s4:clamp(28px,2.9vw,42px);--s5:clamp(38px,4.6vw,66px);
+ --gut:clamp(18px,2.2vw,32px);--gap:clamp(16px,1.7vw,24px);--r:8px;--r1:4px; /* cards, and the controls inside them */
+ color-scheme:dark;--bg:#0d171b;--deep:#09110f;--line:#e9eceb24;--ink:#eef0ef;--dim:#a9b1b2;--acc:#f2a48c}
+.lt{color-scheme:light;--bg:#eef0ef;--line:#10191c24;--ink:#10191c;--dim:#566165;--field:#e2e6e5}
+.dk{--field:#17252b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--s2)/1.55 Lato,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,nav .logo b,.facts b,.dev>p,footer b{font-family:Marcellus,Georgia,serif;font-weight:400;letter-spacing:-.005em}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:var(--s4)}
+h3{font-size:var(--s3);line-height:1.25}
+p{text-wrap:pretty;margin:0}
+[hidden]{display:none!important}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.num{font-variant-numeric:tabular-nums}
+.note{font-size:var(--s1);color:var(--dim)}
+.band{background:var(--bg);color:var(--ink);padding:clamp(80px,9vw,150px) var(--gut)}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:clamp(14px,2vw,28px);min-height:60px;padding:8px var(--gut);color:var(--ink);background:linear-gradient(#0d171bd9,#0d171b00);transition:color .25s}
+nav.lt,nav.solid{background:var(--bg)}
+nav .logo{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none}
+nav .logo b{font-size:22px}
+nav .logo span{font-size:var(--s1);color:var(--dim)}
+nav .sp{flex:1}
+nav .cta{position:relative;min-height:30px;padding:0 11px}
+nav .cta::after,#menu::after{content:"";position:absolute;inset:-8px -3px}
+nav .lk{font-size:var(--s1);text-decoration:none;padding:12px 0}
+nav .lk:hover,nav .lk.on,.txt:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.cta{white-space:nowrap;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:var(--r1);background:var(--ink);color:var(--bg);font-weight:700;font-size:var(--s1);text-decoration:none;border:0;transition:opacity .2s}
+.cta:hover:not(:disabled){opacity:.84}
+.txt{background:none;border:0;padding:12px 0;font-size:var(--s1);font-weight:700;text-align:left}
+
+/* tower */
+#tower{height:1302vh;position:relative;background:var(--deep)}
+.stage{--ub:0px;position:sticky;top:0;height:100vh;overflow:hidden}
+/* touch: the picture is as tall as the screen without the address bar, plus a little; --ub keeps cards above the visible edge */
+@media(pointer:coarse){.stage{--ub:calc(100vh + 48px - 100dvh);height:calc(100vh + 48px)}.intro,.picker,.room,.load{transition:opacity .4s,transform .4s,bottom .25s}}
+#tw{position:absolute;inset:0;width:100%;height:100%;display:block}
+#tw .b{fill:#f2a48c00;stroke:none;cursor:pointer;transition:fill .25s;vector-effect:non-scaling-stroke}
+#tw.pick .b.sold{cursor:not-allowed}
+#pop{pointer-events:none}
+#pop .warm{fill:#8c5020;mix-blend-mode:screen}
+#pop .edge{fill:none;stroke:#ffe0b5;stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+#pop.sold .warm{fill:#0a1114;opacity:.5;mix-blend-mode:normal}
+#pop.sold .edge{stroke:#a9b1b2;stroke-width:1.5}
+.shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#09110fb8,#09110f00 50%),linear-gradient(0deg,#09110fb3,#09110f00 34%)}
+.intro{pointer-events:none;position:absolute;left:var(--gut);bottom:calc(var(--gut) + var(--ub));max-width:680px;transition:opacity .4s,transform .4s}
+.intro h1{font-size:var(--s5);line-height:1.02}
+.intro p{max-width:27em;margin-top:18px}
+.intro .hint{display:block;margin-top:34px;font-size:var(--s1);color:var(--ink)}
+.picker{position:absolute;left:var(--gut);top:50%;transform:translateY(-50%);width:min(308px,calc(100% - 32px));padding:20px;background:#0d171bf0;transition:opacity .35s}
+.picker small{display:block;font-size:var(--s1);color:var(--dim)}
+.picker h2{display:inline-block;font-size:30px;margin:2px 10px 0 0}
+.picker .st{font-size:var(--s1);color:var(--acc)}
+.picker .st.sold{color:var(--dim)}
+.picker dl{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:16px 0 18px;font-size:var(--s1);line-height:1.45}
+.picker dt{color:var(--dim)}
+.picker dd{margin:0;text-align:right}
+#pk-view{min-height:2.9em}
+.picker .row{display:flex;gap:6px;align-items:center}
+.picker .row .cta{flex:1;justify-content:center}
+.step{width:40px;height:40px;border-radius:var(--r1);border:0;background:#ffffff1a;display:grid;place-items:center}
+.step svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.step:hover:not(:disabled){background:#ffffff33}
+.cta:disabled{background:#ffffff1f;color:var(--dim);cursor:default}
+.step:disabled{opacity:.35;cursor:default}
+.picker .tip{font-size:var(--s0);color:var(--dim);margin:14px 0 0}
+.picker,.room,.rail,.sheet{border-radius:var(--r)}
+.where span,.tag,.load,.ok{border-radius:var(--r1)}
+.tag{position:absolute;left:0;top:0;pointer-events:none;display:flex;gap:10px;align-items:baseline;font-size:var(--s2);line-height:1;padding:9px 12px;background:#ffe0b5;color:#10191c;white-space:nowrap;opacity:0;transition:opacity .2s}
+.tag b{font-weight:700}
+.tag::before{content:"";position:absolute;right:100%;top:50%;width:var(--lead,0);height:2px;margin-top:-1px;background:inherit}
+.tag.sold{background:#a9b1b2}
+#slot{position:absolute;inset:0;opacity:0;pointer-events:none;overflow:hidden}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;transform-origin:50% 50%;will-change:transform,filter;background:url(img/first.webp) center/cover}
+#walk{position:absolute;top:130vh}
+.walkui{transition:opacity .4s}
+#fx{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+.gline{position:absolute;height:2px;margin-top:-1px;background:#fff1dc;box-shadow:0 0 6px 1px #ffcf94,0 0 18px 3px #f2a48c99;opacity:0;pointer-events:none}
+.off{opacity:0!important;pointer-events:none!important}
+
+/* walk */
+.where{position:absolute;top:68px;left:var(--gut);display:flex;gap:6px}
+.where span{white-space:nowrap;font-size:var(--s1);padding:6px 11px;background:#0d171bd9}
+.room{position:absolute;left:var(--gut);bottom:calc(var(--gut) + var(--ub));width:min(300px,calc(100% - 2*var(--gut)));padding:16px 18px 18px;background:#0d171be0;opacity:0;transform:translateY(10px);transition:opacity .45s,transform .45s;pointer-events:none}
+.room.on{opacity:1;transform:none}
+.room h3{margin-bottom:5px}
+.room p{font-size:var(--s1);line-height:1.5}
+.rail{position:absolute;right:var(--gut);top:50%;transform:translateY(-50%);list-style:none;margin:0;padding:6px;background:#0d171bd9}
+.rail button{width:100%;min-height:34px;background:none;border:0;border-radius:var(--r1);font-size:var(--s1);text-align:left;color:#c9cfd0;padding:0 14px 0 12px;transition:background .25s,color .25s}
+.rail button:hover{background:#ffffff1a;color:var(--ink)}
+.rail button.on{background:var(--ink);color:var(--bg);font-weight:700}
+.load{position:absolute;left:50%;bottom:calc(24px + var(--ub));transform:translateX(-50%);font-size:var(--s1);background:#0d171bd9;padding:6px 12px}
+
+.sz,#fw{display:none}
+/* upright phones only (.ph is set by the script): the film in a wider window on top, the words and room buttons below */
+.stage.ph{--fh:max(92vw,min(100svh - 304px,125vw))}
+.ph #fw{display:block;position:absolute;height:var(--fh);width:0;visibility:hidden}
+.ph #cv{background:#0d171b}
+.ph .where{top:calc(var(--fh) + 18px);right:var(--gut);justify-content:space-between}
+.ph .where span{padding:0;background:none;color:var(--dim);line-height:20px}
+.ph .room{top:calc(var(--fh) + 42px);bottom:auto;width:auto;right:var(--gut);padding:0;background:none}
+.ph .room h3{font-size:30px;line-height:1.15;margin-bottom:6px}
+.ph .room p{font-size:var(--s2);line-height:1.5}
+.ph .sz{display:block;margin-top:6px;font-size:var(--s1);color:var(--dim)}
+.ph .rail{display:flex;flex-wrap:wrap;gap:8px;inset:auto 0 calc(16px + var(--ub));transform:none;padding:0 var(--gut);background:none;border-radius:0;transition:bottom .25s}
+.ph .rail li{flex:none}
+.ph .rail button{padding:0 13px;background:#ffffff14;white-space:nowrap}
+.ph .rail button.on{background:var(--ink)}
+.ph .load{bottom:auto;top:calc(var(--fh) - 46px)}
+.ph.sh .where{top:calc(var(--fh) + 10px)}.ph.sh .room{top:calc(var(--fh) + 32px)}.ph.sh .room h3{font-size:24px;margin-bottom:2px}.ph.sh .room p{font-size:14px;line-height:1.4}.ph.sh .sz{display:none}
+.ph.sh .rail{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;bottom:calc(12px + var(--ub))}
+
+/* residence: heading, plan and room schedule */
+#residence{position:relative;z-index:2;margin-top:-100vh;min-height:100vh} /* never shorter than the pinned film it slides over */
+.head h2{grid-column:1/8}
+.head p{grid-column:9/13;align-self:end}
+.facts{margin:clamp(40px,5vw,76px) 0 0}
+.facts div{grid-column:span 3}
+.facts b{display:block;font-size:28px;line-height:1.2}
+.home{margin-top:clamp(36px,4vw,60px);align-items:stretch}
+.sheet{grid-column:1/9;background:var(--field);padding:clamp(14px,3vw,48px)}
+.plan{container-type:inline-size;position:relative;max-width:860px;margin:auto;aspect-ratio:1360/1207}
+.plan img{width:100%;height:auto;display:block;filter:saturate(.62)}
+.hl{position:absolute;background:#10191c;mix-blend-mode:multiply;opacity:0;transition:opacity .25s,left .35s,top .35s,width .35s,height .35s;pointer-events:none}
+.plan.sel .hl{opacity:.26}
+.lbl{position:absolute;transform:translate(-50%,-50%);text-align:center;color:#10191c;width:max-content;max-width:22cqw;font-size:clamp(11.5px,1.75cqw,13px);font-weight:700;line-height:1.2;pointer-events:none}
+.sched{grid-column:9/13;display:flex;flex-direction:column}
+.sched ul{list-style:none;margin:0;padding:0;flex:1;display:flex;flex-direction:column}
+.sched li{flex:1;display:flex}
+.sched button{width:100%;min-height:46px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;padding:6px 0;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;font-size:var(--s2);line-height:1.3;transition:padding .25s}
+.sched button span{font-size:var(--s1);color:var(--dim);text-align:right}
+.sched button.on{background:var(--field);padding-inline:12px}
+.sched .note{padding-top:14px}
+
+/* rooms: one large picture, then uneven pairs */
+.shots{row-gap:clamp(32px,4vw,64px);margin-top:clamp(32px,4vw,56px)}
+.shots figure{margin:0}
+.shots .im{overflow:hidden;border-radius:var(--r)}
+.shots img{width:100%;height:100%;object-fit:cover;display:block}
+.f3 img{transform:scale(1.03);transform-origin:50% 100%}
+.shots figcaption{display:flex;gap:14px;justify-content:space-between;padding-top:10px;font-size:var(--s1)}
+.shots figcaption b{font-weight:700}
+.shots figcaption span{color:var(--dim);text-align:right}
+.f0{grid-column:1/13}.f0 .im{aspect-ratio:2.1}
+.f1{grid-column:1/8}.f2{grid-column:8/13}.f1 .im,.f2 .im{height:min(38vw,640px)}
+.f3,.f4{grid-column:1/13}.f3 .im,.f4 .im{aspect-ratio:2.1}
+
+/* homes */
+#homes{--bg:#fff}
+.tbl{width:100%;border-collapse:collapse;margin-top:clamp(28px,3.4vw,48px);font-size:14px;line-height:1.4}
+.tbl th{font-weight:400;font-size:var(--s1);color:var(--dim);text-align:left;padding:0 16px 10px 0}
+.tbl td{padding:3px 16px 3px 0;border-top:1px solid var(--line)}
+.tbl tr>:last-child{text-align:right;padding-right:0}
+.tbl td:not(.h):not(.v),.tbl th{white-space:nowrap}
+.tbl td:first-child{font-weight:700}
+.more{margin-top:22px;display:flex;justify-content:space-between;gap:16px 32px;align-items:center;flex-wrap:wrap}
+
+/* location */
+.pano{display:block;width:100%;height:auto;aspect-ratio:2;max-height:100svh;object-fit:cover;object-position:50% 100%;background:var(--deep)}
+.map{grid-column:1/9;position:relative;aspect-ratio:1.44;min-height:100%;align-self:start;border-radius:var(--r);overflow:hidden;background:#d3dcdc}
+.map svg{position:absolute;inset:0;width:100%;height:100%;display:block;font-size:14px}
+.map .land{fill:#f6f7f6}
+.map text{fill:var(--dim);paint-order:stroke;stroke:#f6f7f6;stroke-width:4px;stroke-linejoin:round;transition:fill .2s}
+.map .sea{stroke:none;font:italic 15px Lato,sans-serif;text-anchor:middle}
+.map .kn{font:22px Marcellus,Georgia,serif;fill:var(--ink);stroke:#d3dcdc}
+.map .me{fill:var(--ink)}.map .ring{fill:#10191c1f}
+.map .rt{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.map .rt.on{stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset .7s cubic-bezier(.3,0,.2,1)}
+.map .pt{cursor:pointer}.map .pt .hit{fill:transparent}.map .pt .dot{fill:#f6f7f6;stroke:#566165;stroke-width:2;transition:fill .2s}
+.map .pt.on .dot{fill:var(--ink);stroke:var(--ink)}.map .pt.on text{fill:var(--ink);font-weight:700}
+.lx{grid-column:9/13;display:flex;flex-direction:column}
+.loc .t{margin-top:20px}
+.loc .d{margin-top:auto;padding-top:40px}
+.loc h3{padding-bottom:12px;border-bottom:1px solid var(--line)}
+#bars{list-style:none;margin:0;padding:0}
+#bars button{width:100%;min-height:46px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;transition:padding .25s}
+#bars button.on{background:var(--field);padding-inline:12px;font-weight:700}
+.loc .note{margin-top:14px}
+
+/* club and developer */
+.club{--bg:#dde3e2}
+.club h2{grid-column:1/6}
+.club .amg{grid-column:6/13;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px var(--gap)}
+.amg h3{margin-bottom:5px}
+.amg p{max-width:26em}
+.dev h2{grid-column:1/6}
+.dev>p{grid-column:6/13;font-size:var(--s3);line-height:1.4;max-width:32em}
+.proj{grid-column:6/13;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-top:44px}
+.proj b{display:block;font-weight:700}
+
+/* visit */
+.fg .l{grid-column:1/6}
+.fg .l p{max-width:27em;margin-top:18px}
+form{grid-column:6/13;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px var(--gap)}
+label{display:grid;gap:6px;font-size:var(--s1);color:var(--dim);align-content:start}
+label.w{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:var(--s2);color:var(--ink);background:var(--field);border:1px solid #e9eceb33;border-radius:var(--r1);padding:10px 12px;min-height:44px;width:100%}
+[aria-invalid]{border-color:var(--acc)}
+select{appearance:none;padding-right:38px;background-repeat:no-repeat;background-position:right 13px center;background-size:16px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23eef0ef' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 6 8 10.5 12.5 6'/%3E%3C/svg%3E")}
+textarea{min-height:88px;resize:vertical}
+form .cta{grid-column:1/-1;justify-self:start;min-height:44px;padding:0 20px}
+.ok{grid-column:1/-1;padding:14px 16px;background:var(--field);border-left:2px solid var(--acc)}
+footer{padding:36px var(--gut) 28px;background:var(--deep);font-size:var(--s1);color:var(--dim)}
+footer .g>*{grid-column:span 3}
+footer b{font-size:22px;color:var(--ink)}
+footer .lks{display:grid;grid-template-columns:repeat(2,max-content);gap:0 32px;align-content:start}
+footer a{text-decoration:none;padding:3px 0}
+footer a:hover{color:var(--ink)}
+footer .legal{grid-column:1/-1;margin-top:44px;font-size:var(--s0);max-width:78em}
+
+/* entrances: only when the script is running */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+
+#menu{display:none}
+@media(max-width:1080px){
+ .facts div{grid-column:span 3}
+ .sheet,.sched{grid-column:1/-1}
+ .sched{margin-top:24px}
+ .map,.lx{grid-column:1/-1}.map{min-height:0}.lx{margin-top:32px}.loc .d{padding-top:32px}
+ .club h2,.dev h2,.fg .l,.head h2{grid-column:1/-1}
+ .head p{grid-column:1/10;margin-top:18px}
+ .club .amg,.dev>p,.proj,form{grid-column:1/-1;margin-top:32px}
+}
+@media(max-width:860px){
+ .tbl .v{display:none}
+ #menu{position:relative;display:grid;place-items:center;min-height:30px;padding:0 11px;border:0;border-radius:var(--r1);background:#ffffff24;font-size:var(--s1);font-weight:700}
+ nav.lt #menu{background:var(--field)}
+ nav{gap:8px;flex-wrap:wrap}
+ .picker .row .cta{min-height:44px}
+ nav .lk{display:none;order:9;flex:1 0 100%;padding:12px 0;font-size:var(--s2);border-top:1px solid var(--line)}
+ nav.open{background:var(--bg)}
+ nav.open .lk{display:block}
+ .step{width:44px;height:44px}
+ .picker{top:auto;bottom:calc(16px + var(--ub));transform:none;padding:16px;width:min(340px,calc(100% - 2*var(--gut)))}
+ .picker h2{font-size:26px;margin-top:0}
+ .picker small,.picker .tip,.picker .lo{display:none}
+ .picker dl{margin:8px 0 14px;gap:3px 16px}
+ .rail{display:none}
+ .shade{background:linear-gradient(0deg,#09110fe0,#09110f00 55%)}
+ .intro{right:var(--gut);bottom:calc(32px + var(--ub))}
+}
+@media(max-width:620px){
+ input,select,textarea{font-size:16px} /* below 16px iPhones zoom the page */
+ .map{aspect-ratio:.95}.map svg{font-size:21px}.map .sea{display:none}.map .kn{font-size:32px}.map .pt .dot{r:7px}.map .rt{stroke-width:5}
+ .head p,footer .g>*{grid-column:1/-1}
+ footer .g>*+*{margin-top:22px}
+ footer a{padding:9px 0}
+ .facts{row-gap:22px}.facts div{grid-column:span 6}
+ .facts b{font-size:24px}
+ .shots figure{grid-column:1/-1}
+ .shots .im,.f1 .im,.f2 .im,.f3 .im,.f4 .im{height:auto;aspect-ratio:3/2}
+ .f2 .im{aspect-ratio:1}
+ .pano{aspect-ratio:.9;object-position:52% 100%}
+ .tbl .h,.tbl .v{display:none}
+ .tbl th,.tbl td{padding-right:8px}
+ .club .amg{gap:26px var(--gap)}
+ .amg p{font-size:var(--s1)}
+ .proj{grid-template-columns:minmax(0,1fr);gap:14px}
+ form{grid-template-columns:minmax(0,1fr)}
+ .sheet{padding:10px}
+ .lbl{font-size:clamp(11px,3.4cqw,13px);line-height:1.1}
+ .lbl:nth-last-of-type(6),.lbl:nth-last-of-type(7){transform:translate(-50%,-72%)} /* dining, master bedroom: clear of the wall below */
+ .lbl:nth-last-of-type(3){max-width:17cqw}
+}
+/* phones held sideways: words stay left of the tower */
+@media(max-height:480px) and (orientation:landscape){
+ .intro{right:auto;width:calc(42.5vw - var(--gut));bottom:calc(20px + var(--ub))}
+ .intro h1{font-size:clamp(28px,4.4vw,38px)}
+ .intro p{margin-top:10px;font-size:14px;line-height:1.45}
+ .intro .hint{margin-top:12px}
+ .shade{background:linear-gradient(90deg,#09110fc4,#09110f00 52%),linear-gradient(0deg,#09110f99,#09110f00 34%)}
+}
+/* touch screens: easier to tap */
+@media(pointer:coarse){
+ nav .cta,#menu{min-height:38px}
+ nav .cta::after,#menu::after{inset:-4px -3px}
+ .rail button{min-height:44px}
+ footer a{padding:11px 0}
+}
+/* very large screens: type grows gently and the page keeps margins, so no photo is taller than the screen */
+@media(min-width:2000px){
+ :root{--u:max(1px,calc(.4px + min(.03125vw,.0556vh)));--s0:calc(12*var(--u));--s1:calc(13*var(--u));--s2:calc(15*var(--u));--s3:calc(20*var(--u));--s4:calc(44*var(--u));--s5:calc(72*var(--u));
+  --gut:max(calc(32*var(--u)),calc((100vw - 168vh)/2));--gap:calc(24*var(--u))}
+ html{scroll-padding-top:calc(60*var(--u))}
+ nav{min-height:calc(60*var(--u))}
+ nav .logo b,footer b{font-size:calc(22*var(--u))}
+ nav .cta{min-height:calc(30*var(--u));padding:0 calc(11*var(--u))}
+ .cta{min-height:calc(40*var(--u));padding:0 calc(16*var(--u))}
+ .intro{max-width:calc(680*var(--u));bottom:calc(32*var(--u) + var(--ub))}
+ .room{bottom:calc(32*var(--u) + var(--ub))}
+ .picker{width:calc(308*var(--u));padding:calc(20*var(--u))}
+ .picker h2{font-size:calc(30*var(--u))}
+ .step{width:calc(40*var(--u));height:calc(40*var(--u))}
+ .where{top:calc(68*var(--u))}
+ .room{width:calc(300*var(--u));padding:calc(17*var(--u))}
+ .rail button{min-height:calc(34*var(--u));padding:0 calc(14*var(--u)) 0 calc(12*var(--u))}
+ .facts b{font-size:calc(28*var(--u))}
+ .plan{max-width:min(100%,calc(860*var(--u)))}
+ .lbl{font-size:calc(13*var(--u))}
+ .sched button,#bars button{min-height:calc(46*var(--u))}
+ .f1 .im,.f2 .im{height:calc((100vw - 2*var(--gut))*.36)}
+ .tbl{font-size:calc(14*var(--u))}
+ input,select,textarea,form .cta{min-height:calc(44*var(--u))}
+}
+@media(max-width:400px){nav .logo span{display:none}.picker .row .cta{padding:0 8px}}
+@media(max-width:340px){.club .amg{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+ <a class="logo" href="#tower"><b>Kinara</b><span>by Arcline</span></a>
+ <span class="sp"></span>
+ <a class="lk" href="#walk">Walkthrough</a>
+ <a class="lk" href="#residence">Residence</a>
+ <a class="lk" href="#homes">Availability</a>
+ <a class="lk" href="#location">Location</a>
+ <a class="lk" href="#amenities">Amenities</a>
+ <a class="cta" href="#enquire">Book a viewing</a>
+ <button id="menu" aria-expanded="false">Menu</button>
+</nav>
+
+<main>
+<section id="tower" aria-label="The tower, floor picker and walkthrough">
+ <div class="stage">
+  <svg id="tw" viewBox="0 0 2720 1530" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <image href="img/tower.webp" fetchpriority="high" width="2720" height="1530"/>
+   <image href="img/tower-hd.webp" x="1150" y="100" width="420" height="1160"/>
+   <image id="fac" x="0" y="0" width="260" height="146.25" preserveAspectRatio="none" opacity="0"/>
+   <clipPath id="sil"><path id="silp"/></clipPath>
+   <clipPath id="one"><rect id="oner" x="1190" width="340"/></clipPath>
+   <g clip-path="url(#sil)"><g id="bands"></g></g>
+   <g id="pop" opacity="0"><g clip-path="url(#one)"><g clip-path="url(#sil)"><image href="img/tower-hd.webp" x="1150" y="100" width="420" height="1160"/><rect class="warm" x="1190" y="130" width="340" height="1040"/></g></g><path class="edge" id="edge"/></g>
+
+  </svg>
+  <div class="shade" id="shade"></div>
+  <div class="intro" id="intro">
+   <h1>Kinara Residences</h1>
+   <p>Forty levels on the Worli sea face, one residence on each floor, every room turned to the Arabian Sea.</p>
+   <span class="hint" id="hint">Scroll to choose your floor</span>
+  </div>
+  <div class="picker off" id="picker" aria-live="polite">
+   <small id="pk-type">Sea Residence</small>
+   <h2 id="pk-level">Level 28</h2>
+   <span class="st" id="pk-st">Available</span>
+   <dl>
+    <dt>Carpet area</dt><dd id="pk-area">2,600 sq ft</dd>
+    <dt class="lo">Plan</dt><dd class="lo" id="pk-plan">2 bedrooms, 2 baths, deck</dd>
+    <dt class="lo">View</dt><dd class="lo" id="pk-view">Sea Link and open sea</dd>
+    <dt>Price</dt><dd id="pk-price">₹ 36.4 Cr</dd>
+   </dl>
+   <div class="row">
+    <button class="step" id="up" aria-label="Higher floor"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 10 8 5.5l4.5 4.5"/></svg></button>
+    <button class="step" id="dn" aria-label="Lower floor"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></button>
+    <button class="cta" id="go">Walk through this home</button>
+   </div>
+   <p class="tip" id="tip">Tap a floor on the tower, or use the arrows.</p>
+  </div>
+  <div class="tag" id="tag"></div>
+  <i class="gline" id="gt"></i><i class="gline" id="gb"></i>
+  <div id="slot"><canvas id="cv"></canvas></div><i id="fw"></i>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="walkui off" id="ui">
+   <div class="where"><span id="where">Level 28 · Sea Residence</span><span id="more">Scroll to walk</span></div>
+   <div id="rooms"></div>
+   <ul class="rail" id="rail"></ul>
+   <div class="load" id="load" hidden>Loading walkthrough</div>
+  </div>
+ </div>
+ <span id="walk"></span>
+</section>
+
+<section class="band lt" id="residence">
+ <div class="g head">
+  <h2 class="rv">One home on every floor</h2>
+  <p class="rv">The living room, sea deck and master suite run along the sea face in one line of glass. The dining room, study, bathrooms and foyer sit behind them, so the view is the first thing you see from the front door.</p>
+ </div>
+ <div class="g facts rv">
+  <div><b>2,600 sq ft</b><span class="note">Carpet area</span></div>
+  <div><b>355 sq ft</b><span class="note">Sea deck</span></div>
+  <div><b>3.2 m</b><span class="note">Floor-to-ceiling height</span></div>
+  <div><b>7 m</b><span class="note">Sea-facing glass in the living room</span></div>
+ </div>
+ <div class="g home">
+  <div class="sheet">
+   <div class="plan" id="plan">
+    <img src="img/plan.webp" loading="lazy" width="2720" height="2414" alt="Floor plan of the Sea Residence: living room, sea deck and master bedroom along the sea face; dining and kitchen, study, dressing room, two bathrooms and foyer behind.">
+    <i class="hl" id="hl"></i>
+   </div>
+  </div>
+  <div class="sched">
+   <ul id="sched"></ul>
+   <p class="note">Choose a room to find it on the plan. The Arabian Sea is at the top.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band lt" id="rooms-gallery" style="padding-top:0">
+ <h2 class="rv">Room by room</h2>
+ <div class="g shots" id="gal"></div>
+</section>
+
+<section class="band lt" id="homes">
+ <div class="g head">
+  <h2 class="rv">Homes available</h2>
+  <p class="rv" id="avail"></p>
+ </div>
+ <table class="tbl num">
+  <thead><tr><th>Level</th><th class="h">Home</th><th>Carpet area</th><th class="v">View</th><th>Price</th><th><span class="sr">Enquire</span></th></tr></thead>
+  <tbody id="rowsH"></tbody>
+ </table>
+ <div class="more"><button class="cta" id="all" aria-expanded="false"></button><p class="note">Sample prices, before taxes and registration.</p></div>
+</section>
+
+<section id="location">
+ <img class="pano" src="img/seaface-tall.webp" width="2880" height="1440" loading="lazy" alt="Kinara at dusk on the Worli sea face, with the Bandra–Worli Sea Link behind.">
+ <div class="band lt"><div class="g loc">
+  <div class="map rv"><svg viewBox="-180 22 945 655" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of Mumbai from Nariman Point to the airport, with Kinara on the Worli sea face beside the Bandra–Worli Sea Link">
+   <path class="land" d="M162.8 567.4L172.2 547.9L188.6 519.9L191.3 510.2L194.9 489.6L197.2 483.1L220.1 442.9L227 424.7L229.6 413.1L229.6 403.4L227.6 395.9L228 384.3L234.2 372.4L238 359.9L244.5 347.9L245.5 344.1L244.7 337.9L242.6 333L241 306.1L236.8 296.7L239 295.9L244.8 301.2L248.1 306L252.1 309.2L254.2 309.2L252.2 313L253.2 321.5L255 324.2L258.3 325.2L260.5 327.6L265.5 328.3L270.1 327.1L283.7 318.9L300.6 302.3L305.5 294.3L313.2 275.3L315.2 263.5L315.3 254.8L313.2 236.4L309.7 226.4L310.8 222.8L315.4 221.1L314.3 218.4L310.6 219.2L307.1 217.7L302 217.9L297.4 220.5L289.1 229.1L287.2 233.5L281.5 235.9L272.6 241.8L267.6 243.1L264.8 249.6L263.8 249.4L261.9 245.4L253.9 247.6L250.1 244.7L249.9 242.2L247.1 240L247.8 235.9L251.9 231L260 214.1L262.8 203.3L267.6 198.1L267.8 195.8L265.7 190.9L260.6 187.5L260 185.7L258.1 184.4L260.4 179.9L261.7 172.6L263.1 171.7L265.4 164.7L263.3 154.2L264.2 147.8L260.5 134.9L260.5 132.7L262.5 129.1L260.9 122.2L266.9 113.7L265.1 104.1L266.9 102.1L267.5 98.4L270 97.2L274.6 87L277.9 75.4L276.9 54.2L270 31.7L264.1 0.7L258.4 -16.3L249.4 -34.8L711.3 -34.8L699.4 -17.1L696.5 -6.7L690.1 4.2L680.9 2.4L668.5 -8.9L664.3 -9.6L661.9 -8.1L671.5 12.8L676.7 28.8L677.4 69.2L681.1 81.8L681.6 97.4L684.5 103.2L687.9 115L693.3 121.7L699 137.1L698.7 149.1L705.2 161.6L705.5 168.2L715.3 175.4L717.9 180.1L718.8 185.9L719.1 191.8L715.5 218.4L716 223.8L711.6 236L706.2 244.4L696.9 255.4L697.1 256.9L700.2 259.1L697.2 263.2L693.6 265.5L689.2 282.3L677.8 289.9L646.3 303.5L645.3 303.4L641.3 297.8L635.9 298.7L629.8 301.8L626.7 310.3L621.6 314.4L608.7 331.8L608.7 335.9L587.6 364.7L579 379.6L562.4 398.7L553.2 403.4L543.8 404.5L534.5 410.6L520.7 406.4L506 406.4L499.2 408.6L491 409.5L484.1 414L479.9 418.5L478.1 418.5L476.9 415.9L474.9 385.8L471.4 362.4L456.4 349.6L449 349.4L446.1 350.3L429.3 360L420.3 363.1L396.2 377L395.9 382.9L391.7 383L390.9 387.7L388.5 393L388.5 396.3L391.2 403.1L395 405.1L392.8 406.6L393.5 409.5L387.8 411.9L388 414.9L379.3 417.9L378.5 419L392.1 453.6L380.5 465L357.4 459.4L355.9 460.5L356.7 462.9L373.8 466.5L373.1 470.6L371.5 472.4L374.7 474.1L374.8 475.2L373 478.3L359 475.5L358.3 477L359.1 478.3L369.1 480.6L368.3 484.8L367.3 487L359.5 486L356.6 484.5L355 488L358.5 493.6L365.1 494.7L365.1 496.4L362.5 497.2L362.9 501.7L360.8 501.8L359.2 504.4L357.1 504.6L355.6 507.7L349.1 534.6L349.7 536L354 537.5L356.8 535.8L357.6 532.7L358.7 532.8L358 536.6L354.8 538.4L353.6 543.2L352.1 542.8L352.5 538.2L349.7 537.1L348.4 537.6L343.1 560.2L344.6 571.8L334.5 613.9L332.6 615.7L336.4 636.6L332 636.8L329.7 622.9L326.3 621.5L322.6 623.5L323.3 629.9L311.4 639.3L312.3 641.6L315.6 640.8L317.5 643.6L323.7 641L316 646.2L323.5 662.3L324.9 662L336.3 649.5L336.8 646.6L337.7 646.3L337.7 649.5L323.4 665.6L320.8 667.1L315.9 666.5L307.1 657.7L305.6 658.3L305.7 661.1L304.3 662.2L301.6 661.8L297.1 672L298.9 674.5L296.5 674.9L295.6 677.1L294 677.4L289.6 681.5L290.1 683.3L292 683.5L293.7 685.2L289 691.3L279.5 698.6L279.1 701.4L273.2 712L263.9 702.6L255.5 712.6L252 715.1L250.3 713.9L249 714.2L248.1 719.1L249.6 722.3L248.8 725.8L250.4 728.7L252.7 729.4L248.3 730.2L247.7 735.4L233.4 754.7L216.7 754.8L208.9 746L205.5 740L202.9 728.9L202.2 719.5L203.2 711.7L206.5 701.8L214 690.3L226.9 673.9L254.7 643L263.5 630.6L267.6 620.4L269.4 609.8L268.8 597.8L266.2 587.3L260.7 576.4L249 560.9L236.2 551.6L225.5 547.3L217.7 546.5L214.8 550.1L215.3 552.4L205.1 559.7L198.3 567.5L195 569.6L189.2 571.1L188 572.7L184.3 573L183.3 577L176.3 585.1L175.1 592.4L173 597.6L173.7 599.4L168.5 601.2L165.7 598L168.7 591.6L168.9 584.3L164.4 578.5Z"/>
+   <text class="sea" x="20" y="392">Arabian Sea</text>
+   <g id="mroutes"></g><g id="mpts"></g>
+   <circle class="ring" cx="240.7" cy="360" r="15"/><circle class="me" cx="240.7" cy="360" r="6.5"/>
+   <text class="kn" x="218" y="367" text-anchor="end">Kinara</text>
+  </svg></div>
+  <div class="lx">
+  <h2 class="rv">On the Worli sea face</h2>
+  <p class="t rv">Kinara stands on the promenade, with the Bandra–Worli Sea Link to the north and Lower Parel's offices and restaurants behind. The sea side of the tower faces west, into the evening light.</p>
+  <div class="d rv"><h3>By car from Kinara</h3><ul class="num" id="bars"></ul><p class="note">Approximate off-peak drive times, sample figures. Routes are simplified. Coastline simplified from <a href="https://github.com/datameet/Municipal_Spatial_Data" target="_blank" rel="noopener">Mumbai wards by DataMeet</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p></div>
+  </div>
+ </div></div>
+</section>
+
+<section class="band lt club" id="amenities">
+ <div class="g">
+  <h2 class="rv">Three club levels, for residents only</h2>
+  <div class="amg" id="amg"></div>
+ </div>
+</section>
+
+<section class="band lt" id="developer">
+ <div class="g dev">
+  <h2 class="rv">Arcline Developers</h2>
+  <p class="rv">Arcline builds a small number of residential towers in Mumbai, each designed around its site. Kinara is the third.</p>
+  <div class="proj" id="proj"></div>
+ </div>
+</section>
+
+<section class="band dk" id="enquire">
+ <div class="g fg">
+  <div class="l">
+   <h2 class="rv">Book a private viewing</h2>
+   <p>Visit the sample residence at the site office on the sea face, or ask for a video walkthrough with our team. We reply within one working day.</p>
+   <p class="note">Site office: Worli sea face, Mumbai<br>Open daily, 10 am to 7 pm</p>
+  </div>
+  <form id="f" novalidate>
+   <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+   <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label>
+   <label class="w">Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+   <label>Residence<select id="f-level" name="level"></select></label>
+   <label>Preferred time<select id="f-time" name="time"><option>Weekday morning</option><option>Weekday evening</option><option>Weekend</option><option>Video call</option></select></label>
+   <label class="w">Anything we should know<textarea id="f-note" name="note"></textarea></label>
+   <button class="cta" type="submit">Request a viewing</button>
+   <div class="ok" id="ok" role="status" hidden></div>
+  </form>
+ </div>
+</section>
+
+</main>
+<footer>
+ <div class="g">
+  <div><b>Kinara</b><br>By Arcline Developers</div>
+  <div>Worli sea face, Mumbai<br>Open daily, 10 am to 7 pm</div>
+  <div class="lks"><a href="#walk">Walkthrough</a><a href="#residence">Residence</a><a href="#homes">Availability</a><a href="#location">Location</a><a href="#amenities">Amenities</a><a href="#developer">Developer</a></div>
+  <div><a class="txt" href="#enquire">Book a viewing</a></div>
+  <p class="legal">Demo website: Kinara and Arcline are fictional, all figures, prices and times are sample content, and images are artist's impressions. A MahaRERA registration number would appear here.</p>
+ </div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ease=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const fmt=n=>n.toLocaleString('en-IN');
+
+/* ---------- levels (sample data) ---------- */
+// floor lines measured on the front elevation: slab k sits at y = -0.6 + 25.65k
+const SOLD=new Set([5,6,7,9,12,15,16,19,22,23,26,31,33,35,38]);
+const P=25.65,SL=k=>-0.6+P*k;
+const VIEW=l=>l>=28?'Sea Link, open sea and the city':l>=14?'Sea Link and open sea':'Open sea and the promenade';
+const LV=[{l:40,k:0,y:142,h:SL(8)-142,type:'Sky Residence',area:4800,plan:'3 bedrooms, roof terrace, pool',price:78}];
+for(let l=39;l>=4;l--)LV.push({l,k:48-l,y:SL(48-l),h:P,type:'Sea Residence',area:2600,plan:'2 bedrooms, 2 baths, deck',price:+(26+(l-4)*0.3).toFixed(1)});
+LV.forEach(v=>{v.sold=SOLD.has(v.l);v.view=v.l===40?'Full sea horizon, city and Sea Link':VIEW(v.l)});
+let sel=LV.find(v=>v.l===28);const tag=$('tag');
+
+/* ---------- tower picker ---------- */
+const tw=$('tw'),bands=$('bands'),X0=1200,X1=1519;
+bands.innerHTML=LV.map(v=>`<rect class="b${v.sold?' sold':''}" data-l="${v.l}" x="${X0}" y="${v.y}" width="${X1-X0}" height="${v.h}"/>`).join('');
+const rects=[...bands.children];
+// outline of the building: straight right side, balconies on the left that step in over every two floors
+const left=y=>{const q=((y-SL(9)+5)%51.3+51.3)%51.3;return 1200+16*q/51.3};
+{let d='M1268 141H1493L1497 193V280H1515V1154H1216';for(let k=43;k>=9;k-=2)d+=`L1216 ${SL(k+2)-2}L1200 ${SL(k)+1}V${SL(k)-3}`;$('silp').setAttribute('d',d+'L1222 222V175H1270Z')}
+let shown=sel,popS=0;
+function lift(v){if(v.l!==shown.l)popS=Math.min(popS,.35);shown=v;
+ const y0=v.l===40?141:v.y-1,y1=v.y+v.h+3,R=v.l===40?1497:v.y+v.h<283?1497:1515;$('oner').setAttribute('y',y0);$('oner').setAttribute('height',y1-y0);
+ $('edge').setAttribute('d',v.l===40?`M1268 141H1493L1497 ${y1}H1223V175H1270Z`:`M${left(y0+2)} ${y0}H${R}V${y1}H${left(y1-5)}Z`);
+ $('pop').setAttribute('class',v.sold?'sold':'');tag.className='tag'+(v.sold?' sold':'');
+ tag.innerHTML='<b>Level '+v.l+'</b>'+(innerWidth>700||v.sold?'<span>'+(v.sold?'Sold':'₹ '+v.price.toFixed(1)+' Cr')+'</span>':'');lift.w=tag.offsetWidth;lift.R=R}
+// show() fills the card for any floor, sold ones too; pick() also makes it the floor you will enter
+function show(v){
+ lift(v);
+ $('pk-type').textContent=v.type;$('pk-level').textContent='Level '+v.l;
+ $('pk-st').textContent=v.sold?'Sold':'Available';$('pk-st').className='st'+(v.sold?' sold':'');
+ $('pk-area').textContent=fmt(v.area)+' sq ft';$('pk-plan').textContent=v.plan;$('pk-view').textContent=v.view;
+ $('pk-price').textContent='₹ '+v.price.toFixed(1)+' Cr';
+ $('go').disabled=v.sold;$('go').textContent=v.sold?'Level '+v.l+' is sold':'Walk through Level '+v.l;
+}
+function pick(v){if(!v||v.sold)return;sel=v;show(v);
+ $('where').textContent='Level '+v.l+' · '+v.type;
+ clearTimeout(pick.t);pick.t=setTimeout(()=>{facLoad(v);if(v.l!==40)$('fac').setAttribute('href',facSrc(v))},90);
+ $('f-level').value=String(v.l);
+ const i=LV.indexOf(v);$('up').disabled=!LV.slice(0,i).some(x=>!x.sold);$('dn').disabled=!LV.slice(i+1).some(x=>!x.sold);
+}
+const next=d=>{let i=LV.indexOf(sel)+d;while(LV[i]&&LV[i].sold)i+=d;if(LV[i])pick(LV[i])};
+$('up').onclick=()=>next(-1);$('dn').onclick=()=>next(1);
+const lv=e=>{const b=e.target.closest('.b');return b&&LV.find(v=>v.l===+b.dataset.l)};
+const mouse=matchMedia('(hover:hover) and (pointer:fine)').matches;
+if(mouse)$('hint').textContent='Move over the tower, or scroll, to choose your floor';
+if(mouse)$('tip').textContent='Move over the tower to see each floor. Click one to go inside.';
+// the mouse previews floors, a click goes in; on touch a tap chooses and the button goes in
+let hero=false,heroT,hot=0;     // hero: the card opened from the first screen by hovering the tower
+const leave=()=>{clearTimeout(heroT);heroT=setTimeout(()=>hero=false,2500)},stay=()=>clearTimeout(heroT);
+bands.addEventListener('click',e=>{const v=lv(e);if(!v||pt>=.58)return;if(!mouse){hero=true;stay()}if(v.sold){show(v);return}pick(v);if(mouse)dive()});
+bands.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||pt>=.58)return;const v=lv(e);if(!v)return;hero=true;stay();
+ // heading left toward the card: keep the floor you were on
+ const away=e.movementX<-3&&-e.movementX>Math.abs(e.movementY)*.8;
+ if(v.l!==hot&&!away){hot=v.l;v.sold?show(v):pick(v)}});
+bands.addEventListener('pointerleave',()=>{hot=0;leave()});
+$('picker').addEventListener('pointerenter',stay);$('picker').addEventListener('pointerleave',leave);
+addEventListener('keydown',e=>{if(!tw.classList.contains('pick'))return;if(e.key==='ArrowUp'){e.preventDefault();next(-1)}if(e.key==='ArrowDown'){e.preventDefault();next(1)}});
+$('go').onclick=()=>dive();
+
+/* viewBox boxes: full cover, push-in, dive onto the chosen floor */
+const TX=(X0+X1)/2;
+function cover(a,cx,cy,zoom){let w=2720/zoom,h=1530/zoom;if(w/h>a)w=h*a;else h=w/a;
+ return[clamp(cx-w/2,0,2720-w),clamp(cy-h/2,0,1530-h),w,h]}
+const mix=(A,B,t)=>A.map((x,i)=>x+(B[i]-x)*t);
+// a box of width W kept inside rect R=[x,y,w,h]
+function inside(a,R,cx,cy,W){let w=Math.min(W,R[2]),h=w/a;if(h>R[3]){h=R[3];w=h*a}
+ return[clamp(cx-w/2,R[0],R[0]+R[2]-w),clamp(cy-h/2,R[1],R[1]+R[3]-h),w,h]}
+// sharp close-up of each floor (lights matched to the tower); its slabs sit on the chosen floor's slabs
+function facRect(v){const top=(v.k%2===0)?871.5:897.15;return[1229,v.y-(top-807),260,146.25]}
+const facSrc=v=>'img/fac/L'+String(v.l).padStart(2,'0')+'.webp',facSeen={};
+function facLoad(v){if(v.l===40||facSeen[v.l])return;facSeen[v.l]=new Image();facSeen[v.l].src=facSrc(v)}
+
+/* ---------- film ---------- */
+// 784 frames at 24 a second. v/ holds 4 full HD frames per image (2 x 2), vm/ 8 (4 x 2) cut for upright phones, aimed at each room
+const N=784;let FH,TALL,COLS,PER,FW,K,gen=0;
+const stage=document.querySelector('.stage'),tall=()=>stage.clientWidth<=540&&stage.clientWidth/stage.clientHeight<=.6;
+const shape=()=>{TALL=tall();COLS=TALL?4:2;PER=TALL?8:4;FW=TALL?864:1920;FH=TALL?960:1080;stage.classList.toggle('ph',TALL);K=Math.ceil(N/PER)};shape();
+const ROOMS=[
+ {f:0,  t:'Arrival',      p:'From the foyer the eye runs straight through the home to the sea.',d:`12'10" × 12'6"`},
+ {f:84, t:'Kitchen',      p:'A stone island with seating for three, open to the dining room.',d:`29'6" × 16'1", with dining`},
+ {f:172,t:'Dining',       p:'A long oak table under a slim brass light, beside the living room.',d:`29'6" × 16'1", with kitchen`},
+ {f:264,t:'Living room',  p:'Seven metres of glass facing the Sea Link, stone underfoot.',d:`29'6" × 24'11"`},
+ {f:430,t:'Sea deck',     p:'A 355 sq ft deck with loungers, open to the west and the evening light.',d:`17'5" × 20'4"`},
+ {f:690,t:'Master suite', p:'The bedroom opens onto the deck and keeps the sea in view from the bed.',d:`17'5" × 21'0"`}];
+$('rooms').innerHTML=ROOMS.map((r,i)=>`<div class="room" id="rm${i}"><h3>${r.t}</h3><p>${r.p}</p><span class="sz">${r.d}</span></div>`).join('');
+$('rail').innerHTML=ROOMS.map((r,i)=>`<li><button id="rl${i}" data-i="${i}">${r.t}</button></li>`).join('');
+const cv=$('cv'),cx=cv.getContext('2d');
+let want=0,cur=-1,busy=0,dec=0;
+const src=k=>(TALL?'vm/':'v/')+String(k+1).padStart(3,'0')+'.webp';
+let blob,state,decoding,order;const bmp=new Map(); // state: 0 to load, 1 loading, 2 here
+const fresh=()=>{gen++;busy=dec=0;blob=new Array(K);state=new Uint8Array(K);decoding=new Set();for(const b of bmp.values())b.close();bmp.clear();cur=-1;
+ order=[...new Set([...Array(8).keys(),...[...Array(Math.ceil(K/8)).keys()].map(i=>i*8),...Array(K).keys()])]};fresh();
+const viaImg=k=>new Promise((y,n)=>{const i=new Image();i.onload=()=>y(i);i.onerror=n;i.src=src(k)});
+function fill(){ // download what is needed next first, then the rest
+ while(busy<6){const t=Math.floor(want/PER);let k=[t,t+1,t+2,t+3].find(i=>i<K&&!state[i]);
+  if(k===undefined)k=order.find(i=>!state[i]);if(k===undefined)return;
+  const G=gen;state[k]=1;busy++;fetch(src(k)).then(r=>r.ok?r.blob():Promise.reject()).catch(()=>viaImg(k))
+   .then(b=>{if(G===gen){blob[k]=b;state[k]=2}},()=>{setTimeout(()=>{if(G===gen){state[k]=0;fill()}},1500)}).finally(()=>{if(G===gen){busy--;fill();near()}})}}
+function near(){ // keep only the images around the current frame decoded
+ const t=Math.floor(want/PER),list=[t,t+1,t+2,t-1,t+3].filter(i=>i>=0&&i<K);
+ if(state[t]!==2){let d=1;while(d<K&&state[t-d]!==2&&state[t+d]!==2)d++;list.push(state[t-d]===2?t-d:t+d)}
+ for(const k of list){if(dec>=3)break;if(state[k]!==2||bmp.has(k)||decoding.has(k))continue;
+  const G=gen;decoding.add(k);dec++;createImageBitmap(blob[k]).then(b=>{if(G!==gen){b.close();return}bmp.set(k,b);const c=Math.floor(want/PER);
+   for(const [i,x] of bmp)if(bmp.size>6&&Math.abs(i-c)>3){x.close();bmp.delete(i)}},()=>{}).finally(()=>{if(G===gen){decoding.delete(k);dec--;near()}})}}
+const ready=f=>bmp.has(Math.floor(f/PER));
+let st=0,sp=-1,fh=0; // st: on phones 0 is the film full screen, 1 the film in its window
+function size(){const r=Math.min(devicePixelRatio||1,2);cv.width=Math.round(cv.clientWidth*r);cv.height=Math.round(cv.clientHeight*r);cur=-1;if(TALL){fh=$('fw').offsetHeight;stage.classList.toggle('sh',stage.clientHeight-104-fh<280)}}
+function paint(f){let k=Math.floor(f/PER),g=f;
+ if(!bmp.has(k)){let b=-1;for(const i of bmp.keys())if(b<0||Math.abs(i-k)<Math.abs(b-k))b=i;if(b<0)return;g=b<k?Math.min(N-1,b*PER+PER-1):b*PER;k=b}
+ if(g===cur&&st===sp)return;cur=g;sp=st;const vh=TALL?Math.round(cv.height-(cv.height-fh*cv.width/cv.clientWidth)*ease(st)):cv.height,j=g%PER,s=Math.max(cv.width/FW,vh/FH),sw=cv.width/s,sh=vh/s; // centred cover crop
+ cx.drawImage(bmp.get(k),(j%COLS)*FW+(FW-sw)/2,Math.floor(j/COLS)*FH+(FH-sh)/2,sw,sh,0,0,cv.width,vh);if(vh<cv.height){cx.fillStyle='#0d171b';cx.fillRect(0,vh,cv.width,cv.height-vh)}}
+// the tower comes first: the film starts downloading once the opening picture is here, or as soon as someone scrolls
+document.readyState==='complete'?fill():addEventListener('load',fill);
+
+/* ---------- zoom blur: tower to apartment ---------- */
+// Scrolling to TH starts it, then it plays by itself in ZT seconds; scrolling back above TH plays it in reverse.
+// Only the picture plays: the page does not scroll.
+const TH=262,ZT=1.25;
+const blurFx=(()=>{const el=$('fx'),g=still?null:el.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true});if(!g)return null;
+ const ac=document.createElement('canvas'),ax=ac.getContext('2d'),bc=document.createElement('canvas'),bx=bc.getContext('2d'),pic={};
+ for(const n of['tower','tower-hd']){pic[n]=new Image();pic[n].src='img/'+n+'.webp'}
+ let U,ok=false,seen=-1,lim=TALL?1200:1600,slow=0,was=0; // lim: longest side in pixels, lowered on slow devices
+ const sh=(k,x)=>{const o=g.createShader(k);g.shaderSource(o,x);g.compileShader(o);return o};
+ const init=()=>{const p=g.createProgram();g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 p;varying vec2 u;void main(){u=p*.5+.5;gl_Position=vec4(p,0,1);}'));
+  g.attachShader(p,sh(g.FRAGMENT_SHADER,`precision highp float;uniform sampler2D A,B;uniform float k,z,b;varying vec2 u;
+void main(){float j=fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453);vec3 c=vec3(0);
+for(int i=0;i<28;i++){vec2 q=(u-.5)*(1.-b*(float(i)+j)/28.);if(k<1.)c+=texture2D(A,q+.5).rgb*(1.-k);if(k>0.)c+=texture2D(B,q/z+.5).rgb*k;}
+gl_FragColor=vec4(c/28.*(1.+.25*b),1.);}`));
+  g.bindAttribLocation(p,0,'p');g.linkProgram(p);ok=g.getProgramParameter(p,g.LINK_STATUS);if(!ok)return;g.useProgram(p);
+  g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);
+  U={};for(const n of['A','B','k','z','b'])U[n]=g.getUniformLocation(p,n);g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL,true);
+  for(const i of[0,1]){g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());for(const q of[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T])g.texParameteri(g.TEXTURE_2D,q,g.CLAMP_TO_EDGE);for(const q of[g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER])g.texParameteri(g.TEXTURE_2D,q,g.LINEAR)}
+  g.uniform1i(U.A,0);g.uniform1i(U.B,1);seen=-1};
+ init();el.addEventListener('webglcontextlost',e=>{e.preventDefault();ok=false});el.addEventListener('webglcontextrestored',init);
+ const up=(i,c)=>{g.activeTexture(g.TEXTURE0+i);g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,c)};
+ return{el,ready:()=>ok&&pic.tower.naturalWidth&&pic['tower-hd'].naturalWidth,
+  draw(t,vb,fr){const n=performance.now(),gap=n-was;was=n;if(gap>34&&gap<400&&++slow>3&&lim>700){lim*=.7;slow=0}
+   const e=(a,b)=>{const x=clamp((t-a)/(b-a),0,1);return x*x*(3-2*x)},f=Math.min(1,lim/Math.max(cv.width,cv.height)),w=Math.round(cv.width*f),h=Math.round(cv.height*f);
+   if(el.width!==w||el.height!==h){el.width=ac.width=bc.width=w;el.height=ac.height=bc.height=h;g.viewport(0,0,w,h);seen=-1}
+   const k=e(.4,.56);
+   if(k<1){const m=w/vb[2];for(const [im,x,y,W,H,a] of[[pic.tower,0,0,2720,1530,1],[pic['tower-hd'],1150,100,420,1160,1],fr]){if(!im||!a)continue;
+     const l=Math.max(x,vb[0]),t=Math.max(y,vb[1]),r=Math.min(x+W,vb[0]+vb[2]),b=Math.min(y+H,vb[1]+vb[3]);if(r<=l||b<=t)continue;
+     const p=im.naturalWidth/W,q=im.naturalHeight/H;ax.globalAlpha=a;ax.drawImage(im,(l-x)*p,(t-y)*q,(r-l)*p,(b-t)*q,(l-vb[0])*m,(t-vb[1])*m,(r-l)*m,(b-t)*m)}up(0,ac)}
+   if(k>0&&seen!==cur){bx.drawImage(cv,0,0,w,h);up(1,bc);seen=cur}
+   g.uniform1f(U.k,k);g.uniform1f(U.z,1+.7*Math.pow(1-clamp((t-.4)/.6,0,1),3));g.uniform1f(U.b,.55*e(.03,.44)*(1-e(.48,.9)));g.drawArrays(g.TRIANGLES,0,3)}}})();
+
+/* ---------- scroll loop ---------- */
+// positions are in vh along the camera's path. The page itself is shorter: PATH pairs [scroll, path], so choosing a floor
+// and entering it takes 130vh of scrolling, not 289. From there on they run at the same rate
+const PATH=[[0,0],[30,54],[75,190],[120,262],[130,289],[9999,10158]];
+const conv=(x,i,j)=>{if(x<0)return x;const k=PATH.findIndex(p=>x<p[i]),A=PATH[k-1],Z=PATH[k];return A[j]+(x-A[i])/(Z[i]-A[i])*(Z[j]-A[j])};
+const toPath=x=>conv(x,0,1),toPage=y=>conv(y,1,0),at=()=>toPath((scrollY-tower.offsetTop)/unit());
+const DIVE=340,FILM0=289,FILM1=1261,LAND=350;   // LAND: where a click on a floor sets you down
+const tower=$('tower'),frameAt=y=>clamp(Math.round((y-FILM0)/(FILM1-FILM0)*(N-1)),0,N-1),yOf=f=>FILM0+(FILM1-FILM0)*f/(N-1);
+const unit=()=>tower.offsetHeight/1302,go=(y,b='instant')=>scrollTo({top:tower.offsetTop+toPage(y)*unit(),behavior:b});
+let pt=0,ys=0,last=0,auto=0,py=0,zb=-1,warm=false;
+// the page moves only when the visitor scrolls. The one exception is a click on a floor or a menu item, which takes them there
+function dive(){hero=false;if(still){go(LAND);return}dive.on=true;auto=0;py=scrollY}
+for(const e of['wheel','touchstart','keydown'])addEventListener(e,()=>dive.on=false,{passive:true});
+document.querySelectorAll('a[href="#walk"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(ys<187){dive();return}go(LAND);ys=LAND}));
+$('rail').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const y=Math.max(LAND,yOf(ROOMS[+b.dataset.i].f+6));go(y);ys=y});
+function tick(now){
+ const dt=Math.min(.05,(now-last)/1000||0);last=now;
+ const W=stage.clientWidth,H=stage.clientHeight,a=W/H,u=unit();
+ if(Math.abs(scrollY-py)>2)dive.on=false;
+ if(!dive.on)py=scrollY;
+ let y=toPath((py-tower.offsetTop)/u);
+ let wait=false;
+ if(dive.on){wait=y>FILM0-12&&!ready(frameAt(y+2));
+  const v=wait?0:Math.min(y<54?130:y<187?210:62,(LAND-y)*2.2+3);
+  auto+=(v-auto)*Math.min(1,dt*(v<auto?8:4));if(wait)auto=0;
+  y=Math.min(LAND,y+auto*dt);if(y>=LAND)dive.on=false;
+  py=tower.offsetTop+toPage(y)*u;scrollTo({top:py,behavior:'instant'})}
+ $('load').hidden=!(wait||(y>FILM0&&y<FILM1&&!bmp.size));
+ ys+=(y-ys)*(still?1:1-Math.exp(-dt*9));if(Math.abs(y-ys)<.05)ys=y;
+ pt=clamp(ys/DIVE,0,1);const pin=clamp((ys-FILM1)/100,0,1);
+ // tower camera: 0-.16 push in, .16-.56 choose, then a zoom to the chosen floor that ends in the zoom blur
+ // past TH the zoom blur runs on its own clock; far jumps skip it
+ if(ys>TH-90||(cur<0&&ys>60))paint(frameAt(ys));
+ const past=ys>=(zb>0?TH-5:TH)&&(cur>=0||ys>TH+60);
+ if(zb<0||still||ys>TH+260||ys<TH-150){zb=past?1:0;st=TALL?zb:0}
+ else{zb=clamp(zb+(past||st>0?1:-1)*dt/ZT,0,1);st=TALL?clamp(st+(past&&zb>=1?dt/.8:-dt/.45),0,1):0}
+ const B0=cover(a,a<1.2?TX:1360,Math.min(765,95+1360/a),1),B1=cover(a,TX-(a<1.2?0:220),670,a<1.2?1.05:1.3),B2=cover(a,TX-(a<1.2?0:220),660,a<1.2?1.16:1.38);
+ const sky=sel.l===40,FRr=sky?null:facRect(sel);
+ const O=sky?[1290,183.4,130,17.4]:[1307.5,sel.y+3.4,51.5,20.4];                    // what the camera aims at
+ const fac=$('fac'),fs=facSeen[sel.l];if(FRr){fac.setAttribute('x',FRr[0]);fac.setAttribute('y',FRr[1].toFixed(2))}
+ let vb;
+ if(ys<190.4)vb=ys<54?mix(B0,B1,1-(1-ys/54)**1.6):mix(B1,B2,clamp((ys-54)/136.4,0,1));
+ else{const t=clamp((ys-190.4)/(TH-190.4),0,1),wT=a<1.2?Math.max(200,250*a):420,w0=B2[2];
+  let w=w0*Math.pow(wT/w0,Math.pow(t,1.3))*Math.pow(.22,Math.pow(clamp(zb/.56,0,1),1.5));w=Math.min(w,w0);
+  const q=clamp((w-wT)/(w0-wT),0,1),X=O[0]+O[2]/2,Y=O[1]+O[3]/2,h=w/a;                         // even zoom, aimed at the floor
+  vb=[clamp(X+(B2[0]+B2[2]/2-X)*q-w/2,0,2720-w),clamp(Y+(B2[1]+B2[3]/2-Y)*q-h/2,0,1530-h),w,h]}
+ const fo=sky||!(fs&&fs.complete&&fs.naturalWidth)?0:ease(clamp((1500-vb[2])/900,0,1));fac.setAttribute('opacity',fo.toFixed(3));
+ tw.setAttribute('viewBox',vb.map(n=>n.toFixed(3)).join(' '));
+ const inside=zb>=1,fx=!inside&&zb>0&&blurFx&&blurFx.ready();
+ if(!fx&&!warm&&blurFx&&blurFx.ready()&&cur>=0){warm=true;blurFx.draw(.45,vb,[null])} // prepare it once, so it starts without a hitch
+ if(fx)blurFx.draw(zb,vb,FRr?[fs,...FRr,fo]:[null]);
+ if(blurFx)blurFx.el.style.opacity=fx?Math.min(1,zb/.05,(1-zb)/.08).toFixed(3):0;
+ tw.style.visibility=inside||(fx&&zb>.3)?'hidden':'';
+ const sx=X=>(X-vb[0])/vb[2]*W,sy=Y=>(Y-vb[1])/vb[3]*H,sl=$('slot');
+ sl.style.opacity=inside||(fx&&zb>.6)?1:fx?0:ease(clamp((zb-.35)/.3,0,1)).toFixed(3);
+ cv.style.transform=pin&&!TALL?`translateY(${(-pin*10).toFixed(2)}vh) scale(${(1+pin*.06).toFixed(4)})`:'none';cv.style.filter=pin&&!TALL?`brightness(${(1-.5*pin).toFixed(3)})`:'none';
+ // glowing slab lines mark the chosen floor until the blur starts
+ const gl=clamp((pt-.57)/.06,0,1)*(1-clamp(zb/.12,0,1)),gx0=sx(sky?1273:X0),gx1=sx(sky?1490:X1);
+ for(const [id,Y] of [['gt',sel.y],['gb',sel.y+sel.h]]){const e=$(id),l=Math.max(-20,gx0);e.style.left=l+'px';e.style.width=Math.max(0,Math.min(W+20,gx1)-l)+'px';e.style.top=sy(Y)+'px';e.style.opacity=gl.toFixed(3)}
+ const picking=(pt>.14||hero)&&pt<.58;
+ $('intro').classList.toggle('off',pt>.12||hero||!!dive.on);
+ tw.classList.toggle('dive',pt>=.58);bands.style.opacity=1-clamp((pt-.58)/.05,0,1);$('picker').classList.toggle('off',!picking);tw.classList.toggle('pick',picking);
+ // the chosen floor lights up in place and its label follows
+ popS+=((picking?1:0)-popS)*(still?1:1-Math.exp(-dt*11));
+ const pcy=shown.y+shown.h/2,pe=$('pop');
+ pe.setAttribute('opacity',popS<.01?0:Math.min(1,popS*1.8).toFixed(3));
+ const te=sx(lift.R),lead=Math.max(0,Math.min(44,W-16-lift.w-te));
+ tag.style.opacity=picking?1:0;tag.style.setProperty('--lead',lead+'px');tag.style.transform=`translate(${Math.min(te+lead,W-16-lift.w).toFixed(1)}px,${sy(pcy).toFixed(1)}px) translateY(-50%)`;
+ $('shade').style.opacity=1-clamp((pt-.58)/.12,0,1);
+ // film
+ const f=frameAt(ys);if(f!==want){const t=Math.floor(want/PER);want=f;if(Math.floor(f/PER)!==t){near();fill()}}
+ let ri=0;ROOMS.forEach((r,i)=>{if(want>=r.f)ri=i});
+ const ui=TALL?st>.6:zb>.92&&pin<.35;if(TALL&&ri!==tick.r){tick.r=ri;const e=$('rl'+ri).parentNode,l=$('rail');l.scrollTo({left:e.offsetLeft-(l.clientWidth-e.offsetWidth)/2,behavior:still?'instant':'smooth'})}$('ui').classList.toggle('off',!ui);
+ $('more').hidden=want>150;
+ ROOMS.forEach((r,i)=>{$('rm'+i).classList.toggle('on',ui&&i===ri);$('rl'+i).classList.toggle('on',i===ri);$('rl'+i).toggleAttribute('aria-current',i===ri)});
+ keep=place();requestAnimationFrame(tick)}
+const ro=new ResizeObserver(size);ro.observe(cv);
+// turning a phone: stay at the same point of the page, and use the film cut for the new shape
+const secs=[...document.querySelectorAll('section[id]')];let keep=null,lastW=innerWidth;
+const place=()=>{const s=secs.findLast(e=>e.getBoundingClientRect().top<=61)||secs[0],b=s.getBoundingClientRect();return{s,f:s===tower?at():(61-b.top)/b.height}};
+addEventListener('resize',()=>{if(innerWidth===lastW)return;lastW=innerWidth;
+ if(TALL!==tall()){shape();fresh();fill()}
+ if(!keep||scrollY<9)return;const{s,f}=keep;if(s===tower){go(f);ys=f}else scrollTo({top:s.getBoundingClientRect().top+scrollY+f*s.offsetHeight-61,behavior:'instant'});py=scrollY;dive.on=false});
+
+/* ---------- plan and room schedule ---------- */
+// name, metres, feet, label position in %, room outline in plan pixels (1360 x 1207)
+const PL=[['Living room','9.0 × 7.6 m',32.4,46,14,114,613,613],['Sea deck','5.3 × 6.2 m',59,28,627,17,980,434],['Master bedroom','5.3 × 6.4 m',84.8,31,993,16,1347,434],['Dining and kitchen','9.0 × 4.9 m',24.6,75,14,622,613,946],['Study or bedroom 2','5.3 × 6.1 m',59,65,627,447,980,853],['Dressing','3.9 × 2.1 m',88,41,1087,447,1347,590],['Master bath','3.9 × 2.7 m',88,56.4,1094,602,1347,782],['Bath 2','3.9 × 2.3 m',86.4,73,1087,794,1347,946],['Foyer','3.9 × 3.8 m',22.6,86,213,959,454,1194]];
+const feet=d=>d.replace(' m','').split(' × ').map(m=>{const i=Math.round(m/.0254);return Math.floor(i/12)+"'"+(i%12)+'"'}).join(' × ');
+$('plan').insertAdjacentHTML('beforeend',PL.map(([n,,x,y])=>`<span class="lbl" style="left:${x}%;top:${y}%">${n}</span>`).join(''));
+$('sched').innerHTML=PL.map(([n,d],i)=>`<li><button data-i="${i}" aria-pressed="false">${n}<span class="num">${feet(d)}<br>${d}</span></button></li>`).join('');
+const sb=[...$('sched').querySelectorAll('button')];let kept=-1;
+const room=i=>{const p=PL[i];$('plan').classList.toggle('sel',!!p);sb.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',k===kept)});
+ if(p){const e=$('hl').style;e.left=p[4]/13.6+'%';e.top=p[5]/12.07+'%';e.width=(p[6]-p[4])/13.6+'%';e.height=(p[7]-p[5])/12.07+'%'}};
+sb.forEach((b,i)=>{b.onclick=()=>{kept=kept===i?-1:i;room(kept)};if(mouse){b.onpointerenter=()=>room(i);b.onpointerleave=()=>room(kept)}});
+
+/* ---------- room pictures ---------- */
+const G=[['living-room','Living room','Sea Link through 7 m of glass','50% 100%'],['kitchen-room','Kitchen','Stone island with three oak stools','50%'],['dining-room','Dining','Oak table under a slim brass light','50%'],['deck','Sea deck','Teak loungers, west light','50% 100%'],['bedroom','Master bedroom','Oak floor, the sea beside the bed','50%']];
+$('gal').innerHTML=G.map(([f,t,d,x],i)=>`<figure class="f${i} rv"><div class="im"><img src="img/${f}.webp" width="1920" height="1080" alt="${t}" loading="lazy" style="object-position:${x.includes(' ')?x:x+' 50%'}"></div><figcaption><b>${t}</b><span>${d}</span></figcaption></figure>`).join('');
+
+/* ---------- homes ---------- */
+const FREE=LV.filter(v=>!v.sold);
+$('avail').textContent=FREE.length+' of '+LV.length+' homes are available. Every home has its own floor, and the price rises with the level.';
+let openAll=false;
+const homes=()=>{$('rowsH').innerHTML=(openAll?FREE:FREE.slice(0,8)).map(v=>`<tr><td>Level ${v.l}</td><td class="h">${v.type}, ${v.plan}</td><td>${fmt(v.area)} sq ft</td><td class="v">${v.view}</td><td>₹ ${v.price.toFixed(1)} Cr</td><td><button class="txt" data-l="${v.l}" aria-label="Enquire about Level ${v.l}">Enquire</button></td></tr>`).join('');
+ $('all').textContent=openAll?'Show fewer':'Show all '+FREE.length+' homes';$('all').setAttribute('aria-expanded',openAll)};
+homes();$('all').onclick=()=>{openAll=!openAll;homes();if(!openAll)$('homes').scrollIntoView()};
+$('rowsH').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick(LV.find(v=>v.l===+b.dataset.l));$('enquire').scrollIntoView();$('f-name').focus({preventScroll:true})});
+
+/* ---------- location (sample drive times) ---------- */
+const D=[['Sea Link entry',3],['Lower Parel',10],['Bandra West',15],['BKC',20],['Nariman Point',25],['Mumbai airport',35]];
+const DP=[[246.0,336.7,"M240.7 360C241.6 356.1 245.1 340.6 246.0 336.7"],[289.4,405.9,"M240.7 360C242.5 362.0 248.1 366.4 251.6 372.2C255.1 378.0 255.2 389.2 261.5 394.8C267.8 400.4 284.8 404.0 289.4 405.9"],[287.8,182.3,"M240.7 360C241.6 356.1 247.3 344.2 246.0 336.7C244.7 329.2 235.2 322.5 232.8 314.8C230.5 307.1 230.1 298.2 231.9 290.4C233.7 282.6 237.3 274.9 243.4 267.8C249.5 260.7 261.3 254.6 268.4 247.7C275.5 240.8 282.6 233.2 286.1 226.1C289.6 219.0 289.1 212.5 289.4 205.2C289.7 197.9 288.1 186.1 287.8 182.3"],[406.2,160.0,"M240.7 360C241.6 356.1 247.3 344.2 246.0 336.7C244.7 329.2 235.2 322.5 232.8 314.8C230.5 307.1 230.1 298.2 231.9 290.4C233.7 282.6 237.3 274.9 243.4 267.8C249.5 260.7 259.1 254.6 268.4 247.7C277.7 240.8 290.3 232.0 299.3 226.1C308.3 220.2 311.3 218.0 322.3 212.2C333.3 206.4 351.1 200.0 365.1 191.3C379.1 182.6 399.4 165.2 406.2 160.0"],[265.1,648.3,"M240.7 360C239.5 364.1 235.1 375.3 233.5 384.3C231.9 393.3 233.6 401.4 230.9 413.9C228.2 426.4 221.3 444.6 217.1 459.1C212.9 473.6 205.6 488.7 205.5 500.9C205.4 513.1 211.7 525.2 216.4 532.2C221.1 539.2 227.4 538.6 233.5 542.6C239.6 546.6 247.6 549.0 253.2 556.5C258.8 564.0 264.7 577.4 267.0 587.8C269.3 598.2 267.3 609.0 267.0 619.1C266.7 629.2 265.4 643.4 265.1 648.3"],[435.8,50.8,"M240.7 360C241.6 356.1 247.3 344.2 246.0 336.7C244.7 329.2 235.2 322.5 232.8 314.8C230.5 307.1 230.1 298.2 231.9 290.4C233.7 282.6 237.3 274.9 243.4 267.8C249.5 260.7 259.1 254.9 268.4 247.7C277.7 240.4 288.9 233.1 299.3 224.3C309.7 215.5 322.3 207.8 330.5 194.8C338.7 181.8 342.3 164.7 348.6 146.1C354.9 127.5 360.6 98.6 368.3 83.5C376.0 68.4 383.4 61.2 394.7 55.7C405.9 50.2 428.9 51.6 435.8 50.8"]];   // dot position and route on the map
+$('mroutes').innerHTML=DP.map(p=>`<path class="rt" pathLength="1" d="${p[2]}"/>`).join('');
+$('mpts').innerHTML=D.map(([n],i)=>`<g class="pt" data-i="${i}"><circle class="hit" cx="${DP[i][0]}" cy="${DP[i][1]}" r="22"/><circle class="dot" cx="${DP[i][0]}" cy="${DP[i][1]}" r="4.5"/><text x="${DP[i][0]+13}" y="${DP[i][1]+(i===3?-5:5)}">${n}</text></g>`).join('');
+$('bars').innerHTML=D.map(([n,m],i)=>`<li><button data-i="${i}"><span>${n}</span><span>${m} min</span></button></li>`).join('');
+let goTo=2;const lb=[...$('bars').querySelectorAll('button')],lp=[...$('mpts').children],lr=[...$('mroutes').children];
+const way=i=>[lb,lp,lr].forEach(s=>s.forEach((e,k)=>{e.classList.toggle('on',k===i);if(s===lb)e.setAttribute('aria-pressed',k===goTo)}));
+[...lb,...lp].forEach(e=>{const i=+e.dataset.i;e.addEventListener('click',()=>{goTo=i;way(i)});if(mouse){e.addEventListener('pointerenter',()=>way(i));e.addEventListener('pointerleave',()=>way(goTo))}});way(goTo);
+
+/* ---------- amenities ---------- */
+const AM=[['25 m pool','Glass-edged, facing the sea, with a shaded deck'],['Spa and steam','Two treatment rooms, steam and a cold plunge'],['Fitness studio','Strength and cardio, with a trainer on call'],['Residents’ lounge','A double-height room on the podium garden'],['Private dining','A twelve-seat room with its own kitchen'],['Valet and concierge','Around the clock, with three cars per residence']];
+$('amg').innerHTML=AM.map(([t,d])=>`<div class="rv"><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+/* ---------- projects ---------- */
+const PR=[['Kinara Residences','Worli','Launching now'],['Arcline Prabhadevi','Prabhadevi','Completed 2024'],['Arcline Juhu Grove','Juhu','Completed 2021']];
+$('proj').innerHTML=PR.map(([n,p,d])=>`<div class="rv"><b>${n}</b>${p}<br><span class="note">${d}</span></div>`).join('');
+
+/* ---------- entrances ---------- */
+if(!still&&'IntersectionObserver'in self){document.documentElement.classList.add('js');
+ const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+ document.querySelectorAll('.rv').forEach(e=>io.observe(e))}
+
+/* ---------- phone menu ---------- */
+const nav=document.querySelector('nav'),menu=o=>{nav.classList.toggle('open',o);$('menu').setAttribute('aria-expanded',o);$('menu').textContent=o?'Close':'Menu'};
+$('menu').onclick=()=>menu(!nav.classList.contains('open'));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+const bar=()=>{const t=i=>$(i).getBoundingClientRect().top;nav.classList.toggle('lt',t('residence')<=61&&t('enquire')>61);nav.classList.toggle('solid',t('enquire')<=61);
+ // underline the section you are in
+ let on='';for(const i of['walk','residence','homes','location','amenities','developer','enquire'])if(t(i)<=innerHeight*.35)on='#'+i;
+ nav.querySelectorAll('.lk').forEach(a=>{const c=a.getAttribute('href')===on;a.classList.toggle('on',c);a.toggleAttribute('aria-current',c)})};
+addEventListener('scroll',bar,{passive:true});addEventListener('resize',bar);bar();
+
+/* ---------- enquiry ---------- */
+$('f-level').innerHTML=LV.filter(v=>!v.sold).map(v=>`<option value="${v.l}">Level ${v.l} · ${v.type}</option>`).join('');
+$('f').addEventListener('submit',e=>{e.preventDefault();const n=$('f-name').value.trim(),p=$('f-phone').value.trim(),o=$('ok');
+ const m=$('f-email').value.trim(),bad=!n?['f-name','Please add your name.']:p.replace(/\D/g,'').length<10?['f-phone','Please add a phone number with at least 10 digits.']:m&&!/^\S+@\S+\.\S+$/.test(m)?['f-email','Please check your email address.']:null;
+ for(const i of['f-name','f-phone','f-email'])$(i).toggleAttribute('aria-invalid',!!bad&&bad[0]===i);
+ if(bad){o.hidden=false;o.textContent=bad[1];$(bad[0]).focus();return}
+ o.hidden=false;o.textContent='Thank you, '+n+'. In the live site our team would call you about Level '+$('f-level').value+'. This is a demo page, so nothing was sent.';e.target.reset();pick(sel)});
+
+pick(sel);py=scrollY;ys=at();
+requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
